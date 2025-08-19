@@ -10,4 +10,4 @@ services:
     container_name: app2
     build: .
     ports:
-      - "80:80"
+      - "8080:80"
