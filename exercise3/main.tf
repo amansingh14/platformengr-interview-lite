@@ -1,6 +1,6 @@
 module "service_config" {
   source = ".//modules/helloworld"
-  user   = "NONAME"
+  user   = "GameThis"
 }
 
 resource "local_file" "helloworld" {
